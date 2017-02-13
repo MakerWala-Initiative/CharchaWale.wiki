@@ -226,7 +226,7 @@ If you have commit access, please follow this process for merging patches and cu
 4. If there is anything you don’t like, leave a comment below the respective
    lines and submit a "Request changes" review. Repeat until everything has
    been addressed.
-5. If you are not sure about something, mention `@MakerWala-Initiative/maintainers` or specific
+5. If you are not sure about something, mention `@charchawale-maintainers` or specific
    people for help in a comment.
 6. If there is only a tiny change left before you can merge it and you think
    it’s best to fix it yourself, you can directly commit to the author’s fork.
