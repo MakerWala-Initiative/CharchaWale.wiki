@@ -1,5 +1,7 @@
 Welcome to the CharchaWale wiki!
 
+Please visit our [website](http://makerwale.in/vision/) to learn more about background of [MakerWale Project](http://makerwale.in/vision/) if you would like to join in us & start your contribution!
+
 This is the main guideline for contributors to the project. Please take a moment to review this document prior to your first contribution so that your participation can be easy and effective for everyone involved.
 
 # Contributing to Charchawale
