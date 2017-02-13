@@ -9,7 +9,7 @@ the developers managing and developing this open source project. In return,
 they should reciprocate that respect in addressing your issue, assessing
 changes, and helping you finalize your pull requests.
 
-As for everything else in the project, the contributions to Hoodie are governed by our Code of Conduct & Coding Standards (TBC).
+As for everything else in the project, the contributions to CharchaWale are governed by our Code of Conduct & Coding Standards (TBC).
 
 
 ## Using the issue tracker
@@ -144,7 +144,7 @@ on how to send one :)
 8. [Open a Pull Request](https://help.github.com/articles/using-pull-requests/)
     with a clear title and description.
 
-### For Members of the Hoodie Contributors Team
+### For Members of the CharchaWale Contributors Team
 
 1. Clone the repo and create a branch
 
