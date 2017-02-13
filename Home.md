@@ -79,7 +79,9 @@ provide as much detail and context as possible.
 ### Test-Drive Development
 
 **Strictly follow test-driven development** (TDD). Please do not submit any pull requests without properly
-implemented unit test suites. If you are unfamiliar with TDD, refer to the article ["What is TDD? What is Unit Testing?"](https://simpleprogrammer.com/2017/01/30/tdd-unit-testing/?__s=dat7wcvu1vzzekd9kxu8) by Simple Programmer.
+implemented unit test suites. If you are unfamiliar with TDD, refer to the article ["What is TDD? What is Unit Testing?"](https://simpleprogrammer.com/2017/01/30/tdd-unit-testing/?__s=dat7wcvu1vzzekd9kxu8) by Simple Programmer. 
+
+For a more detailed guide, refer to [Test-driven development Extensive Tutorial](https://github.com/grzesiek-galezowski/tdd-ebook) by Grzesiek Galezowski. However, sample codes are in Java, but TDD has been most standardized in Java/C++/C# (true OOP) communities. 
 
 Also, please test your code with *regression tests* and make sure it passes both your unit test cases
 & existing regression tests before making a pull request (PR). PRs that do not satisfy these two criteria will be closed with a reference to this section.
