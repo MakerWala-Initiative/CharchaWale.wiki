@@ -27,6 +27,11 @@ requests](#pull-requests), but please respect the following restrictions:
 * Please **do not** derail or troll issues. Keep the discussion on topic and
   respect the opinions of others.
 
+## Documentation Contribution
+
+We try to centralize our documentation in the Wiki Page instead of *.md files in the project for easy and organized knowledge base.
+
+Please give any feedback/suggestions about the wiki on [issue #1](https://github.com/MakerWala-Initiative/CharchaWale/issues/1). For MakerWala-Initiative Contributors, feel free to make your minor changes (spelling, grammar, broken links, etc. ) directly on the wiki pages, but do discuss about major changes to the wiki page in [issue #1](https://github.com/MakerWala-Initiative/CharchaWale/issues/1).
 
 ## Bug reports
 
