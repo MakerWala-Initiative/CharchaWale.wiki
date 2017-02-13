@@ -76,7 +76,7 @@ provide as much detail and context as possible.
 
 ## Pull requests
 
-### Test-Drive Development
+### Test-Driven Development
 
 **Strictly follow test-driven development** (TDD). Please do not submit any pull requests without properly
 implemented unit test suites. If you are unfamiliar with TDD, refer to the article ["What is TDD? What is Unit Testing?"](https://simpleprogrammer.com/2017/01/30/tdd-unit-testing/?__s=dat7wcvu1vzzekd9kxu8) by Simple Programmer. 
