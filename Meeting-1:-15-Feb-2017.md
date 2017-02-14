@@ -41,3 +41,4 @@ Participants: Ted, Sanjana, Damini, Tu An, Bhaskar
    - Requirements and good-to-have features for the social app are updated in the [Project CharchaWale slides](https://docs.google.com/presentation/d/1LTdSeMjfGrcHymflSKydyHlKd3oSgJaS8JS5cl1jP8E/edit?usp=sharing) . These will be updated in Github once all details are filled up.
    - Light-weight, kid-friendly operating systems that may restrict access to distracting sites & online content for installation on probably PCs running on Pentium 2 processors. Ted used Sugars before, but it was not very suitable. Ubuntu 14.04 requires 700 MHz of core-processor at the minimum, so it may not work on school's PC. CentOS-5 also requires Pentium 3 or higher (500MHz or higher)
    - [Best Linux distros for kids](http://www.tecmint.com/best-linux-distributions-for-kids/)
+   - [Best lightweight Linux distros for older computers](https://www.maketecheasier.com/best-lightweight-linux-distribution-for-older-computers/)
