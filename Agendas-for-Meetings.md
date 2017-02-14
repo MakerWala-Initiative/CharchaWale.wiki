@@ -1,38 +1,12 @@
 # Phase 0 - UX Research & Basic UI Design
 
-## Meeting 1 ( must be before 22 Feb 17):
+## Meeting 1 (15 Feb 17):
 
 1. Relevant contact - roles & responsibilities
-   a. Damini - (Mini-)Computer Expert, contact point for devices available in India
-   b. Vibha - internship with Makerwale, highly motivated MIT year 1. Role: Contact point with MIT (developers); probably run focus group + research on students & work on the code base too
- 
 2. Standardize Workflow
-   - Document the app development on [this wiki](https://github.com/MakerWala-Initiative/CharchaWale/wiki)
-   - All files (including UX research, UI design, road map) should be uploaded onto the [project-details branch]() of this repository  
-   - Scrum framework:
-      1. Actors:
-         - Product Owner (final say on feature list): Ted
-         - Scrum master (one member of the development team/ sprint - in charge of sprint progress)
-         - Development team: UX/UI designers, developers, QA testers
-      
-      2. Administrative details:
-         - Sprints: 1-2 weeks each
-         - 1 review meeting for the development team
-         - 1 review meeting of all stakeholders after each sprint (retrospective)
-         - Artifacts: 1 integrated backlog. 1 sprint backlog/sprint. 1 retrospective report/ sprint. 1 burndown chart/ sprint
-         - Project management platform: [Projects](https://github.com/MakerWala-Initiative/CharchaWale/projects) tab of this repo
-
 3. General Updates on students' language & tech-savviness (w.r.t. Android tablet)
-   a. Language: speak in Hindi, write in Hinlish with minimal English. Require an existing web app to convert Hinlish to Hindi or English. 
-   b. Can use common apps like youtube, common google apps
-
 4. Plan for onsite UX Research & UI Design
-   a. Firstly, send the plan to the team for feedback & logistics preparation.
-   b. Secondly, double confirm the availability of the onsite team prior to conducting any research/ tests.
-
 5. Finalize a method for collecting data on the way tablets are being used
-   a. Ted is gonna test out [App Usage for Android](
-
 6. Developing a timeline on implementing the decided method & the user data automatically sent to a remote mail id
 7. Timeline for development of a code to analyse the data, and using it for UI development
-8. Other features for the social app are updated in the [Project CharchaWale slides](https://docs.google.com/presentation/d/1LTdSeMjfGrcHymflSKydyHlKd3oSgJaS8JS5cl1jP8E/edit?usp=sharing) . These will be updated in Github once all details are filled up.
+8. Other updates
