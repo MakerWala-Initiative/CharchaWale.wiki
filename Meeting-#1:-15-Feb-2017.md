@@ -1,6 +1,6 @@
 # Meeting 1 (15 Feb 17):
 
-Phase #0: UX Research & Basic UI Design
+**Phase #0: UX Research & Basic UI Design**
 
 Participants: Ted, Sanjana, Damini, Tu An, Bhaskar
 
