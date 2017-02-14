@@ -5,8 +5,8 @@ Phase #0: UX Research & Basic UI Design
 Participants: Ted, Sanjana, Damini, Tu An, Bhaskar
 
 1. Relevant contact - roles & responsibilities
-   a. Damini - (Mini-)Computer Expert, contact point for devices available in India
-   b. Vibha - internship with Makerwale, highly motivated MIT year 1. Role: Contact point with MIT (developers); probably run focus group + research on students & work on the code base too
+   1. Damini - (Mini-)Computer Expert, contact point for devices available in India
+   2. Vibha - internship with Makerwale, highly motivated MIT year 1. Role: Contact point with MIT (developers); probably run focus group + research on students & work on the code base too
  
 2. Standardize Workflow
    - Document the app development on [this wiki](https://github.com/MakerWala-Initiative/CharchaWale/wiki)
