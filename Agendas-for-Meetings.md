@@ -1,6 +1,8 @@
 # Phase 0 - UX Research & Basic UI Design
 
-## Meeting 1 (15 Feb 17):
+## Meeting 2 (28 Feb 17)
+
+## Meeting 1 (15 Feb 17)
 
 1. Relevant contact - roles & responsibilities
 2. Standardize Workflow
