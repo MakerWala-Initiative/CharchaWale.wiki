@@ -15,6 +15,7 @@ Priority explained:
 |`***` | makerwale | view shared media file updates in my dashboard | quickly check out my peers' contribution at a glance|
 |`***`| makerwale | identify my makerwale levels | I can access the privileges of my level|
 |`***`| makerwale/masterwale | upvote/like/thank the shared content | I show my appreciation for praiseworthy and helpful contribution|
+|`***`| makerwale | view all the notifications of updates on my shared contents, comments, private messages, new achievements | I can see these updates first upon logging into the app |
 |`?`| makerwale | can identify myself from a dropdown menu (with names or emojis) when interacting with the platform | practice and observe the Honor Codes |
 |`?`| makerwale | can identify myself by compulsorily taking my own photo prior to posting/commenting | practice and observe the Honor Codes |
 |`***` | makerwale | comment on shared media files | give feedback to my friends' contribution|
