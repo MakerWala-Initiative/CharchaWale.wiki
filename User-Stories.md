@@ -13,6 +13,7 @@ Priority explained:
 |`***` `?`| senior masterwale | sign up/log in the platform with my own protected account | easily, quickly and securely sign up/in| 
 |`***` `?`| masterwale | sign up/log in the platform with my google account | easily, quickly and securely sign up/in| 
 |`***` | makerwale | view shared media file updates in my dashboard | quickly check out my peers' contribution at a glance|
+|`***`| makerwale | identify my makerwale levels | I can access the privileges of my level|
 |`?`| makerwale | can identify myself from a dropdown menu (with names or emojis) when interacting with the platform | practice and observe the Honor Codes |
 |`?`| makerwale | can identify myself by compulsorily taking my own photo prior to posting/commenting | practice and observe the Honor Codes |
 |`***` | makerwale | comment on shared media files | give feedback to my friends' contribution|
