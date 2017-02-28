@@ -6,8 +6,8 @@
 * Developers' Documentation
    * [User Profiles]()
    * [User Stories](https://github.com/MakerWala-Initiative/CharchaWale/wiki/User-Stories)
-   * [Use cases]()
-   * [Product Survey]()
+   * [Use cases](https://github.com/MakerWala-Initiative/CharchaWale/wiki/Use-Cases)
+   * [Product Survey](https://github.com/MakerWala-Initiative/CharchaWale/wiki/Product-Survey)
    * UX Research Plans
       * [Makerwales]()
       * [Masterwales]()
