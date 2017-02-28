@@ -4,7 +4,7 @@
    * [Meeting Minutes](https://github.com/MakerWala-Initiative/CharchaWale/wiki/Meeting-Minutes)
       * [Meeting #1](https://github.com/MakerWala-Initiative/CharchaWale/wiki/Meeting-1:-15-Feb-2017)
 * Developers' Documentation
-   * [User Stories]()
+   * [User Stories](https://github.com/MakerWala-Initiative/CharchaWale/wiki/User-Stories)
    * [User cases]()
    * [Product Survey]()
    * UX Research Plans
