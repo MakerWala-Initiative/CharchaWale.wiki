@@ -4,11 +4,15 @@ Priority explained:
 `***` Core functionalities
 `**` Core non-functional features
 `*` Nice-to-have features
+`?` In doubt or on hold features
 
 |Priority| As a ... | I can ... |so that ... |
 |:---:| --- | --- | ---|
-|`***` | user | sign up/log in the platform with my google account | easily, quickly and securely sign up/in| 
+|`***` `?`| user | sign up/log in the platform as a group without passwords | easily, quickly and securely sign up/in| 
+|`***` `?`| senior masterwale | sign up/log in the platform with my own protected account | easily, quickly and securely sign up/in| 
+|`***` `?`| masterwale | sign up/log in the platform with my google account | easily, quickly and securely sign up/in| 
 |`***` | makerwale | view shared media file updates in my dashboard | quickly check out my peers' contribution at a glance|
+|`?`| makerwale | can identify himself/herself from a dropdown menu when interacting with the platform | practice and observe the Honor Codes |
 |`***` | makerwale | comment on shared media files | give feedback to my friends' contribution|
 |`***` | makerwale | edit my comments on shared media files | make any changes|
 |`***` | makerwale | delete any of my comments on shared media files | it can totally disappear|
