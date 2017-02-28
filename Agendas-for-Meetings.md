@@ -2,6 +2,12 @@
 
 ## Meeting 2 (28 Feb 17)
 
+1. Welcome new members joining in the app development
+2. Understand roles and responsibilities
+3. Timeline for work plan
+4. Review user stories
+5. Select existing products for product surveys
+
 ## Meeting 1 (15 Feb 17)
 
 1. Relevant contact - roles & responsibilities
