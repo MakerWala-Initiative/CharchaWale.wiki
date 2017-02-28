@@ -1,10 +1,11 @@
 # Brainstorm user stories
 
 Priority explained:
-`***` Core functionalities
-`**` Core non-functional features
-`*` Nice-to-have features
-`?` In doubt or on hold features
+
+- `***` Core functionalities
+- `**` Core non-functional features
+- `*` Nice-to-have features
+- `?` In doubt or on hold features
 
 |Priority| As a ... | I can ... |so that ... |
 |:---:| --- | --- | ---|
