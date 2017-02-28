@@ -24,6 +24,7 @@ Priority explained:
 |`***`| user | change the privacy settings of my shared contents| I can restrict who can view and/or comment on them|
 |`***`| makerwale | contribute to my friends' posts that I have the rights to edit | contribute my knowledge |
 |`***`| makerwale/masterwale | view the contribution history like in Wikipedia Page History or even [Wikipedia diff](https://en.wikipedia.org/w/index.php?title=Wikipedia:Requests_for_arbitration/InShaneee/Workshop&diff=next&oldid=115703696) | acknowledge contributors|
+|`*`| makerwale | login with QR scan | easily and quite securely login with my QR code| 
 |`*`| makerwale | add tags to my shared contents | I can quickly find/filter them by tags|
 |`*`| makerwale | search for contents by keywords or tags on the top search bar in the fixed navigator | I can quickly find what I want |
 |`*`| user | sort the displayed contents in my dashboard by popularity, uploaded timings, last modified timings, etc. | I can skim through what I want to see quickly |
