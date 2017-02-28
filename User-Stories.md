@@ -14,6 +14,7 @@ Priority explained:
 |`***` `?`| masterwale | sign up/log in the platform with my google account | easily, quickly and securely sign up/in| 
 |`***` | makerwale | view shared media file updates in my dashboard | quickly check out my peers' contribution at a glance|
 |`***`| makerwale | identify my makerwale levels | I can access the privileges of my level|
+|`***`| makerwale/masterwale | upvote/like/thank the shared content | I show my appreciation for praiseworthy and helpful contribution|
 |`?`| makerwale | can identify myself from a dropdown menu (with names or emojis) when interacting with the platform | practice and observe the Honor Codes |
 |`?`| makerwale | can identify myself by compulsorily taking my own photo prior to posting/commenting | practice and observe the Honor Codes |
 |`***` | makerwale | comment on shared media files | give feedback to my friends' contribution|
@@ -29,8 +30,7 @@ Priority explained:
 |`*`| makerwale | login with QR scan | easily and quite securely login with my QR code| 
 |`*`| makerwale | add tags to my shared contents | I can quickly find/filter them by tags|
 |`*`| makerwale | search for contents by keywords or tags on the top search bar in the fixed navigator | I can quickly find what I want |
-|`*`| user | sort the displayed contents in my dashboard by popularity, uploaded timings, last modified timings, etc. | I can skim through what I want to see quickly |
-|`*`| makerwale/masterwale | upvote/like/thank the shared content | I show my appreciation for praiseworthy and helpful contribution| 
+|`*`| user | sort the displayed contents in my dashboard by popularity, uploaded timings, last modified timings, etc. | I can skim through what I want to see quickly | 
 |`*`| makerwale | write posts with the option of embedding media files | I can make more contribution |
 |`*`| makerwale | report shared content that violates the honor codes and codes of conduct | I can help keep the platform fair for all users |
 |`*`| user | log out of my platform at my own will | I can keep my account secure after use |
